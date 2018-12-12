@@ -9,3 +9,4 @@
 
 **Misc**
 - [Memory sanity check](https://github.com/mgonzaledk/event-frame/wiki/Memory-sanity-check)
+- Demo
