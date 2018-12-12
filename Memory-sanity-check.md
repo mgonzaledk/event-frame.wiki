@@ -1,4 +1,4 @@
-# Memory sanity check
+# Valgrind output
 ```
 ==24272== HEAP SUMMARY:
 ==24272==     in use at exit: 0 bytes in 0 blocks
