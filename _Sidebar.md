@@ -4,4 +4,4 @@
 - [Semaphore](https://github.com/mgonzaledk/event-frame/wiki/Semaphore)
 
 **Misc**
-- [Valgrind output](https://github.com/mgonzaledk/event-frame/wiki/Memory-sanity-check)
+- [Memory sanity check](https://github.com/mgonzaledk/event-frame/wiki/Memory-sanity-check)
